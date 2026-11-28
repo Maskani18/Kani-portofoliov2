@@ -532,8 +532,8 @@ export const S: SiteConfig = {
     {
       q: { en: 'What roles are you looking for?', id: 'Posisi apa yang Anda cari?' },
       a: {
-        en: 'I focus on two tracks: Software Quality Assurance (manual tester) and Junior IT Support & Network Support (helpdesk, troubleshooting, MikroTik). Open to roles in either track. (TODO-DATA: availability/preferred location if needed)',
-        id: 'Saya fokus di dua jalur: Software Quality Assurance (manual tester) dan Junior IT Support & Network Support (helpdesk, troubleshooting, MikroTik). Terbuka untuk peran di salah satu jalur. (TODO-DATA: ketersediaan/lokasi preferensi jika diperlukan)',
+        en: 'I am focused on two tracks: Software Quality Assurance (manual tester) and Junior IT Support & Network Support (helpdesk, troubleshooting, MikroTik). Open to roles in either of these tracks.',
+        id: 'Saya fokus di dua jalur: Software Quality Assurance (manual tester) dan Junior IT Support & Network Support (helpdesk, troubleshooting, MikroTik). Terbuka untuk peran di salah satu jalur.',
       },
     },
     {
