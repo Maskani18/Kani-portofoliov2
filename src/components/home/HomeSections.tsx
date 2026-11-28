@@ -492,14 +492,8 @@ export function HomeSections() {
           <div>
             <p className="big rv">
               {t(
-                'I am Maskani, a D4 Software Engineering graduate from Politeknik Negeri Indramayu (GPA 3.55/4.00). My work sits between software quality assurance and IT/network support.',
-                'Saya Maskani, lulusan D4 Rekayasa Perangkat Lunak Politeknik Negeri Indramayu (IPK 3,55/4,00). Fokus saya ada di persimpangan software quality assurance dan IT/network support.',
-              )}
-            </p>
-            <p className="big rv">
-              {t(
-                'In QA, I handled manual testing and UAT at PT Qtasnim Digital Teknologi: test scenarios, test cases, bug reporting, and retesting with developers. In IT support, I worked on hardware/software troubleshooting, Windows and printer setup, LAN/proxy/MikroTik networking, and CCTV maintenance during internships at Diskominfo Indramayu and PT Dirgantara Indonesia.',
-                'Di QA, saya menangani manual testing dan UAT di PT Qtasnim Digital Teknologi: skenario uji, test case, pelaporan bug, dan retesting bersama developer. Di IT support, saya menangani troubleshooting hardware/software, instalasi Windows dan printer, jaringan LAN/proxy/MikroTik, serta pemeliharaan CCTV saat magang di Diskominfo Indramayu dan PT Dirgantara Indonesia.',
+                'I am a Software Engineering fresh graduate with an Applied Bachelors Degree (D4) and experience in IT Support and Quality Assurance (QA) Through IT Support internships and field work practice at a government agency and a manufacturing company, I handled users device and network issues, both on-site and remotely. As a QA Intern, I was directly involved in testing web applications. I am able to write test scenarios and test cases, perform functional testing and User Acceptance Testing (UAT), log bugs, and carry out retesting, with basic knowledge of API testing using Postman as well as SQL.I also built a web-based monitoring system for my undergraduate thesis. I am used to documenting issues systematically and coordinating with users, developers, and IT vendors, and I am ready to contribute in an IT Support or QA role.',
+                'Fresh graduate D4 Sarjana Terapan Rekayasa Perangkat Lunak dengan pengalaman di bidang IT Support dan Quality Assurance (QA). Melalui magang dan PKL di bidang IT Support pada instansi pemerintah dan perusahaan manufaktur, saya menangani kendala perangkat dan jaringan pengguna, baik secara langsung maupun remote. Sebagai QA Intern, saya terlibat langsung dalam pengujian aplikasi web serta mampu menyusun test scenario dan test case, menjalankan functional testing dan User Acceptance Testing (UAT), mencatat bug, dan melakukan retesting, dengan dasar pengujian API menggunakan Postman serta SQL. Saya juga membangun sistem monitoring berbasis web untuk skripsi. Terbiasa mendokumentasikan masalah secara sistematis dan berkoordinasi dengan pengguna, developer, maupun vendor IT, saya siap berkontribusi pada posisi IT Support atau QA.',
               )}
             </p>
             <p className="about-aka rv">

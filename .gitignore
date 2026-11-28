@@ -41,3 +41,5 @@ pnpm-debug.log*
 scratch
 *.py
 *.mjs.bak
+.vercel
+.env*

@@ -339,7 +339,7 @@ export const buildSeoConfig = (env: EnvRecord = {}): SeoConfig => ({
   timezone: TIMEZONE,
   image: {
     /** Dedicated social card (1.91:1) — square artwork crops badly in feeds. */
-    url: '/og-image.png',
+    url: '/og-image.webp',
     width: 1200,
     height: 630,
     type: 'image/png',

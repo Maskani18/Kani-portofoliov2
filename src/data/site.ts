@@ -46,7 +46,8 @@ export type ProjectCategory =
   | 'Template'
   | 'Creative'
   | 'AI & Automation'
-  | 'Quality Assurance';
+  | 'Quality Assurance'
+  | 'IT Support';
 
 export interface RawProject {
   title: LocalizedText;
@@ -197,7 +198,9 @@ const roleFor = (p: RawProject): LocalizedText => {
               ? { en: 'Business system', id: 'Sistem bisnis' }
               : p.category === 'AI & Automation'
                 ? { en: 'AI & automation', id: 'AI & otomatisasi' }
-                : { en: 'Web app', id: 'Aplikasi web' };
+                : p.category === 'IT Support'
+                  ? { en: 'IT support', id: 'IT support' }
+                  : { en: 'Web app', id: 'Aplikasi web' };
   return { en: `${kind.en} · ${stack}`, id: `${kind.id} · ${stack}` };
 };
 
